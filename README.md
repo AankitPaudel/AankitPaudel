@@ -50,8 +50,6 @@ I'm a Computer Science student at the University of Idaho, deeply passionate abo
 [![AWS](https://img.shields.io/badge/aws-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)](#) 
 [![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)](#)
 
-## 📊 GitHub Stats
-![Ankit's GitHub stats](https://github-readme-stats.vercel.app/api?username=AnkitPaudel&hide=prs,contribs&theme=tokyonight)
 
 ⚡ **Fun Fact**: I'm fascinated by the potential of AI to transform industries and improve everyday life!
 
