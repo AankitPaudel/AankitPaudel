@@ -12,7 +12,7 @@ I'm a Computer Science student at the University of Idaho, deeply passionate abo
 
 ## 📫 Connect With Me
 [![Linkedin Badge](https://img.shields.io/badge/-Ankit_Paudel-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-paudel-125015232/)
-- 📧 Email: paud6218@vandals.uidaho.edu
+- 📧 Email: paudel.ankit99@gmail.com
 
 ## 💻 Technical Skills
 
